@@ -26,19 +26,17 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
 <p style="margin: 0 0 14px; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1b4fa0">Carte interactive pour les communes</p>
 <h1 style="margin: 0; font-size: clamp(38px, 6vw, 64px); line-height: 1.04; letter-spacing: -0.02em">Votre commune en 3D, dans la poche de chaque visiteur.</h1>
 <p style="margin: 20px 0 0; font-size: 19px; line-height: 1.55; color: #33415a; max-width: 600px">Relief, villages, patrimoine et balades guidées sur une seule carte. Elle s'ouvre dans le navigateur, s'installe comme une application et fonctionne même sans réseau, avec une voix en quatre langues.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px">
-<a class="btn" href="#contact" style="background: #0e2a5c; color: #fff">Demander une démonstration</a>
-<a class="btn" href="#video" style="background: #fff; color: #0e2a5c; border: 1.5px solid #0e2a5c">Voir la carte en vidéo</a>
-</div>
 </div>
 </section>
 
 <section id="video" style="max-width: 1180px; margin: 0 auto; padding: 8px 24px 0">
-<div style="position: relative"><video src="presentation.mp4" id="pvid" poster="poster2.jpg" autoplay muted loop playsinline aria-label="Vidéo de présentation commentée de la carte 3D : survol de Sainte-Ode, la Cabane d'Ode, Tillet, les balades guidées et le livre d'or" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 22px; box-shadow: 0 20px 50px rgba(10,25,60,.22); background: #0e2a5c"></video></div><div style="text-align:center;margin-top:14px"><button id="psnd" type="button" style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; background: #0e2a5c; color: #fff; font: 600 16px Inter, system-ui, sans-serif; box-shadow: 0 6px 18px rgba(10,25,60,.2); cursor: pointer">🔊 Écouter la présentation</button></div>
+<div style="position: relative"><video src="presentation.mp4" id="pvid" poster="poster2.jpg" autoplay muted loop playsinline aria-label="Vidéo de présentation commentée de la carte 3D : survol de Sainte-Ode, la Cabane d'Ode, Tillet, les balades guidées et le livre d'or" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 22px; box-shadow: 0 20px 50px rgba(10,25,60,.22); background: #0e2a5c"></video></div><div style="text-align:center;margin-top:14px"><button type="button" class="fs" data-v="pvid" style="min-height: 48px; padding: 0 22px; border-radius: 999px; font: 600 16px Inter, system-ui, sans-serif; cursor: pointer; border: 1.5px solid #0e2a5c; background: #fff; color: #0e2a5c; margin-right: 10px">⛶ Plein écran</button><button id="psnd" type="button" style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; background: #0e2a5c; color: #fff; font: 600 16px Inter, system-ui, sans-serif; box-shadow: 0 6px 18px rgba(10,25,60,.2); cursor: pointer">🔊 Écouter la présentation</button></div>
 <p style="margin: 12px 0 0; font-size: 14px; color: #56627a; text-align: center">Présentation commentée (55 s) : la voix est celle qui lit les fiches et les balades sur la carte.</p>
 <h2 style="margin: 48px 0 6px; font-size: 28px; color: #0f1b2e; text-align: center">Une carte, plusieurs regards</h2>
 <p style="margin: 0 0 16px; font-size: 16px; color: #46536b; text-align: center">Même vue, trois fonds de carte : plan 3D, photo aérienne (aussi en HD) et carte de 1777, avec ou sans arbres.</p>
-<video src="comparaison.mp4" poster="poster3.jpg" autoplay muted loop playsinline aria-label="Vidéo comparative : la même vue de Sainte-Ode coupée en deux, plan 3D et photo aérienne, photo et photo HD, avec et sans arbres" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 22px; box-shadow: 0 20px 50px rgba(10,25,60,.22); background: #0e2a5c"></video>
+<video id="cvid" src="comparaison.mp4" poster="poster3.jpg" autoplay muted loop playsinline aria-label="Vidéo comparative : la même vue de Sainte-Ode coupée en deux, plan 3D et photo aérienne, photo et photo HD, avec et sans arbres" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 22px; box-shadow: 0 20px 50px rgba(10,25,60,.22); background: #0e2a5c"></video>
+<div style="text-align:center;margin-top:14px"><button type="button" class="fs" data-v="cvid" style="min-height: 48px; padding: 0 22px; border-radius: 999px; font: 600 16px Inter, system-ui, sans-serif; cursor: pointer; border: 1.5px solid #0e2a5c; background: #fff; color: #0e2a5c">⛶ Plein écran</button></div>
+<div style="text-align:center;margin-top:40px"><a class="btn" href="mailto:nddigitalconnect@gmail.com?subject=D%C3%A9monstration%20carte%203D" style="background: #0e2a5c; color: #fff">Demander une démonstration</a></div>
 </section>
 
 <section id="offre" style="max-width: 1180px; margin: 0 auto; padding: 72px 24px 24px">
@@ -153,8 +151,7 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
 
 <section id="contact" style="max-width: 1180px; margin: 0 auto; padding: 72px 24px 80px; text-align: center">
 <img src="loup.png" alt="Le loup de ND Digital Connect" style="display: block; width: 280px; max-width: 70%; height: auto; margin: 0 auto 24px">
-<h2 style="margin: 0; font-size: 40px">Envie de voir votre commune en 3D ?</h2>
-<p style="margin: 14px auto 28px; font-size: 18px; color: #46536b; max-width: 620px">Une démonstration ? Cliquez ci-dessous.</p>
+<h2 style="margin: 0 0 28px; font-size: 40px">Envie de voir votre commune en 3D ?</h2>
 <a class="btn" href="mailto:nddigitalconnect@gmail.com?subject=D%C3%A9monstration%20carte%203D" style="background: #0e2a5c; color: #fff">Demander une démonstration</a>
 <p style="margin: 28px 0 0; font-size: 15px; color: #56627a">Nicolas Dermine · NDdigitalconnect · <a href="mailto:nddigitalconnect@gmail.com">nddigitalconnect@gmail.com</a> · <a href="tel:+32471615012">0471 61 50 12</a></p>
 </section>
@@ -166,4 +163,5 @@ function upd(){b.textContent=v.muted?'🔊 Écouter la présentation':'🔇 Coup
 b.onclick=function(){if(v.muted){v.muted=false;v.currentTime=0;v.play();}else{v.muted=true;}upd();};
 if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}
 upd();})();
+document.querySelectorAll('.fs').forEach(function(b){b.onclick=function(){var v=document.getElementById(b.dataset.v);if(v.requestFullscreen)v.requestFullscreen();else if(v.webkitRequestFullscreen)v.webkitRequestFullscreen();else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();};});
 </script></body></html>
