@@ -35,7 +35,7 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
 <section id="video" style="max-width: 1180px; margin: 0 auto; padding: 8px 24px 0">
 <div style="position: relative"><video src="presentation.mp4" id="pvid" poster="poster2.jpg" autoplay muted loop playsinline aria-label="Vidéo de présentation commentée de la carte 3D : survol de Sainte-Ode, la Cabane d'Ode, Tillet, les balades guidées et le livre d'or" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 22px; box-shadow: 0 20px 50px rgba(10,25,60,.22); background: #0e2a5c"></video></div><div style="text-align:center;margin-top:14px"><button type="button" class="fs" data-v="pvid" style="min-height: 48px; padding: 0 22px; border-radius: 999px; font: 600 16px Inter, system-ui, sans-serif; cursor: pointer; border: 1.5px solid #0e2a5c; background: #fff; color: #0e2a5c; margin-right: 10px">⛶ Plein écran</button><button id="psnd" type="button" style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; background: #0e2a5c; color: #fff; font: 600 16px Inter, system-ui, sans-serif; box-shadow: 0 6px 18px rgba(10,25,60,.2); cursor: pointer">🔊 Écouter la présentation</button></div>
 <h2 style="margin: 48px 0 6px; font-size: 28px; color: #0f1b2e; text-align: center">Une carte, plusieurs regards</h2>
-<p style="margin: 0 0 16px; font-size: 16px; color: #46536b; text-align: center">Même vue, trois fonds de carte : plan 3D, photo aérienne (aussi en HD) et carte de 1777.</p>
+<p style="margin: 0 0 16px; font-size: 16px; color: #46536b; text-align: center">Même vue, plusieurs fonds de carte : plan 3D, photo aérienne (aussi en HD), cartes anciennes et relief LiDAR.</p>
 <video id="cvid" src="comparaison.mp4" poster="poster3.jpg" autoplay muted loop playsinline aria-label="Vidéo comparative : la même vue de Sainte-Ode coupée en deux, plan 3D et photo aérienne, photo et photo HD, avec et sans arbres" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 22px; box-shadow: 0 20px 50px rgba(10,25,60,.22); background: #0e2a5c"></video>
 <h2 style="margin: 48px 0 6px; font-size: 28px; color: #0f1b2e; text-align: center">Une balade, pas à pas</h2>
 <p style="margin: 0 0 16px; font-size: 16px; color: #46536b; text-align: center">On choisit une promenade balisée, son tracé s’affiche, puis on suit le balisage au sol.</p>
@@ -99,9 +99,34 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
 <h3 style="margin: 12px 0 6px; font-size: 19px">Livre d’or</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #46536b">Les visiteurs laissent un mot, un souvenir ou un merci ; vous relisez avant publication.</p>
 </div><div style="background: #fff; border-radius: 18px; padding: 22px; border: 1px solid #dde3ee">
-<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1b4fa0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z M9 4v14 M15 6v14"></path></svg>
-<h3 style="margin: 12px 0 6px; font-size: 19px">Carte ancienne</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #46536b">La carte de Ferraris de 1777 en fond de carte, avec un curseur pour comparer.</p>
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1b4fa0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8v4l3 2 M3 12a9 9 0 1 0 3-6.7 M3 4v4h4"></path></svg>
+<h3 style="margin: 12px 0 6px; font-size: 19px">Machine à remonter le temps</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #46536b">Cartes de 1777 et de 1850, photos aériennes de 1971, et un écran coupé en deux pour comparer avec aujourd’hui.</p>
+</div>
+<div style="background: #fff; border-radius: 18px; padding: 22px; border: 1px solid #dde3ee">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1b4fa0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-6 4 4 3-3 6 5 M3 20h18"></path></svg>
+<h3 style="margin: 12px 0 6px; font-size: 19px">Relief LiDAR</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #46536b">Le relief mesuré au laser, sans la forêt : chemins creux, anciennes terrasses, fosses… et une chasse aux formes cachées.</p>
+</div>
+<div style="background: #fff; border-radius: 18px; padding: 22px; border: 1px solid #dde3ee">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1b4fa0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z M10 9l5 3-5 3z"></path></svg>
+<h3 style="margin: 12px 0 6px; font-size: 19px">Histoire animée</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #46536b">Une carte animée de la ligne de front, des reconstitutions en 3D et des décors aux étapes du circuit.</p>
+</div>
+<div style="background: #fff; border-radius: 18px; padding: 22px; border: 1px solid #dde3ee">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1b4fa0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h3l2-3h8l2 3h3v12H3z M12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8"></path></svg>
+<h3 style="margin: 12px 0 6px; font-size: 19px">Qu’est-ce que je vois ?</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #46536b">On pointe le téléphone vers le paysage : le nom des villages et des lieux s’affiche sur l’image de la caméra, avec leur fiche.</p>
+</div>
+<div style="background: #fff; border-radius: 18px; padding: 22px; border: 1px solid #dde3ee">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1b4fa0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v2 M5.6 5.6l1.4 1.4 M3 12h2 M17 12a5 5 0 1 0-10 0 M7 17h10 M9 20h6"></path></svg>
+<h3 style="margin: 12px 0 6px; font-size: 19px">Carte vivante</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #46536b">La carte suit l’heure et la météo réelles : soleil, nuages, neige, et les fenêtres qui s’allument le soir.</p>
+</div>
+<div style="background: #fff; border-radius: 18px; padding: 22px; border: 1px solid #dde3ee">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1b4fa0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 15.4 6.8 18.1l1-5.8L3.5 8.2l5.9-.9z"></path></svg>
+<h3 style="margin: 12px 0 6px; font-size: 19px">Chasses au trésor</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #46536b">Des jeux pour les familles et les écoles, sur la carte ou sur le terrain.</p>
 </div>
 
 </div>
@@ -125,7 +150,7 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
 <div style="background: #0e2a5c; color: #fff; border-radius: 22px; padding: 30px">
 <p style="margin: 0; font-size: 15px; opacity: .85">1. Création de la carte</p>
 <p style="margin: 6px 0 16px; font: 700 30px 'Space Grotesk', sans-serif">Un montant unique</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; opacity: .92">Carte 3D du territoire, fiches de lieux, balades guidées, voix et traductions en 4 langues, photos des visiteurs et livre d'or.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; opacity: .92">Carte 3D du territoire, fiches de lieux, balades guidées, voix et traductions en 4 langues, photos des visiteurs et livre d'or, et les modules choisis : cartes anciennes, relief LiDAR, histoire animée, chasses au trésor…</p>
 </div>
 <div style="background: #0e2a5c; color: #fff; border-radius: 22px; padding: 30px">
 <p style="margin: 0; font-size: 15px; opacity: .85">2. Maintenance et mises à jour</p>
