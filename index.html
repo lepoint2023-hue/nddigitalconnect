@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Votre territoire en 3D – NDdigitalconnect</title><meta name="robots" content="index,follow">
-<meta name="description" content="Carte 3D interactive pour votre territoire (communes, tourisme, parcs naturels) : relief, patrimoine, balades guidées avec voix en 4 langues, hors connexion.">
+<meta name="description" content="Carte 3D interactive pour votre territoire (communes, tourisme, parcs naturels) : relief, patrimoine, balades guidées avec voix en 4 langues, films de reconstitution historique, hors connexion.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
@@ -43,6 +43,11 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
 <h2 style="margin: 48px 0 6px; font-size: 28px; color: #0f1b2e; text-align: center">Remonter le temps, lire le relief</h2>
 <p style="margin: 0 0 16px; font-size: 16px; color: #46536b; text-align: center">Le relief LiDAR révèle ce que cache la forêt, les cartes anciennes montrent le territoire d’autrefois, et l’histoire s’anime sur la carte.</p>
 <video src="nouveautes.mp4" poster="poster5.jpg" autoplay muted loop playsinline aria-label="Vidéo : la même vue en photo puis en relief LiDAR, la vue de Tillet aujourd’hui, en 1971, en 1850 et en 1777, puis la carte animée de la bataille des Ardennes" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 22px; box-shadow: 0 20px 50px rgba(10,25,60,.22); background: #0e2a5c"></video>
+<h2 style="margin: 48px 0 6px; font-size: 28px; color: #0f1b2e; text-align: center">Votre histoire, racontée en films</h2>
+<p style="margin: 0 auto 16px; font-size: 16px; line-height: 1.5; color: #46536b; text-align: center; max-width: 760px">À Sainte-Ode, la bataille des Ardennes se vit étape par étape : la carte animée raconte, puis un court film de reconstitution prend tout l’écran. Neuf films de 45 à 50 secondes, avec le son, à revoir quand on veut.</p>
+<video id="fvid" src="films.mp4" poster="poster6.jpg" preload="none" muted loop playsinline aria-label="Bande-annonce des films de reconstitution de la bataille des Ardennes à Sainte-Ode : soldats dans la neige, une famille réfugiée dans une cave, les combats, puis le village reconstruit" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 22px; box-shadow: 0 20px 50px rgba(10,25,60,.22); background: #0e2a5c"></video>
+<div style="text-align:center;margin-top:14px"><button type="button" class="fs" data-v="fvid" style="min-height: 48px; padding: 0 22px; border-radius: 999px; font: 600 16px Inter, system-ui, sans-serif; cursor: pointer; border: 1.5px solid #0e2a5c; background: #fff; color: #0e2a5c; margin: 0 5px 8px">⛶ Plein écran</button><button id="fsnd" type="button" style="min-height: 48px; padding: 0 22px; border-radius: 999px; font: 600 16px Inter, system-ui, sans-serif; cursor: pointer; border: 0; background: #0e2a5c; color: #fff; box-shadow: 0 6px 18px rgba(10,25,60,.2); margin: 0 5px 8px">🔊 Écouter la bande-annonce</button></div>
+<p style="margin: 6px 0 0; font-size: 14px; color: #46536b; text-align: center">Images créées par intelligence artificielle à partir des faits historiques locaux. Certaines scènes évoquent la violence de la guerre.</p>
 <div style="text-align:center;margin-top:40px"><a class="btn" href="mailto:nddigitalconnect@gmail.com?subject=D%C3%A9monstration%20carte%203D" style="background: #0e2a5c; color: #fff">Demander une démonstration</a></div>
 </section>
 
@@ -114,7 +119,7 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
 <div style="background: #fff; border-radius: 18px; padding: 22px; border: 1px solid #dde3ee">
 <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1b4fa0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v12H4z M10 9l5 3-5 3z"></path></svg>
 <h3 style="margin: 12px 0 6px; font-size: 19px">Histoire animée</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #46536b">Une carte animée de la ligne de front, des reconstitutions en 3D et des décors aux étapes du circuit.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #46536b">Une carte animée de la ligne de front, des films de reconstitution en plein écran, avec le son, et des décors 3D aux étapes du circuit.</p>
 </div>
 <div style="background: #fff; border-radius: 18px; padding: 22px; border: 1px solid #dde3ee">
 <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1b4fa0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h3l2-3h8l2 3h3v12H3z M12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8"></path></svg>
@@ -153,7 +158,7 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
 <div style="background: #0e2a5c; color: #fff; border-radius: 22px; padding: 30px">
 <p style="margin: 0; font-size: 15px; opacity: .85">1. Création de la carte</p>
 <p style="margin: 6px 0 16px; font: 700 30px 'Space Grotesk', sans-serif">Un montant unique</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; opacity: .92">Carte 3D du territoire, fiches de lieux, balades guidées, voix et traductions en 4 langues, photos des visiteurs et livre d'or, et les modules choisis : cartes anciennes, relief LiDAR, histoire animée, chasses au trésor…</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; opacity: .92">Carte 3D du territoire, fiches de lieux, balades guidées, voix et traductions en 4 langues, photos des visiteurs et livre d'or, et les modules choisis : cartes anciennes, relief LiDAR, histoire animée, films de reconstitution, chasses au trésor…</p>
 </div>
 <div style="background: #0e2a5c; color: #fff; border-radius: 22px; padding: 30px">
 <p style="margin: 0; font-size: 15px; opacity: .85">2. Maintenance et mises à jour</p>
@@ -194,6 +199,14 @@ h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif}
 function upd(){b.textContent=v.muted?'🔊 Écouter la présentation':'🔇 Couper le son';}
 b.onclick=function(){if(v.muted){v.muted=false;v.currentTime=0;v.play();}else{v.muted=true;}upd();};
 if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}
+upd();})();
+(function(){var v=document.getElementById('fvid'),b=document.getElementById('fsnd'),p=document.getElementById('pvid'),pb=document.getElementById('psnd');if(!v||!b)return;
+var calme=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function upd(){b.textContent=v.muted?'🔊 Écouter la bande-annonce':'🔇 Couper le son';}
+b.onclick=function(){if(v.muted){if(p&&!p.muted&&pb)pb.click();v.muted=false;v.currentTime=0;v.play();}else{v.muted=true;}upd();};
+if(pb)pb.addEventListener('click',function(){if(p&&!p.muted&&!v.muted){v.muted=true;upd();}});
+/* la vidéo ne se charge et ne joue que lorsqu'on arrive dessus */
+if('IntersectionObserver' in window&&!calme)new IntersectionObserver(function(e){if(e[0].isIntersecting){var q=v.play();if(q)q.catch(function(){});}else v.pause();},{threshold:.25}).observe(v);else v.controls=true;
 upd();})();
 document.querySelectorAll('.fs').forEach(function(b){b.onclick=function(){var v=document.getElementById(b.dataset.v);if(v.requestFullscreen)v.requestFullscreen();else if(v.webkitRequestFullscreen)v.webkitRequestFullscreen();else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();};});
 </script>
