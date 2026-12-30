@@ -223,4 +223,21 @@ addEventListener('resize',refaire);if(window.ResizeObserver)new ResizeObserver(r
 document.addEventListener('visibilitychange',function(){actif=!document.hidden;});requestAnimationFrame(image);
 })();
 </script>
+<script>
+/* Alerte « quelqu'un ouvre la page promo » sur le téléphone de Nicolas (ntfy, via le Worker du livre d'or de la carte).
+   Ses appareils : ouvrir une fois la page (ou la carte) avec ?moi ; ?moi=0 pour annuler. Une seule alerte par visite.
+   Pour arrêter : ALERTE_VISITES=false. */
+(function(){var ALERTE_VISITES=true;try{
+  var q=location.search;
+  if(/[?&]moi=0\b/.test(q))localStorage.removeItem('so3d-moi');else if(/[?&]moi\b/.test(q))localStorage.setItem('so3d-moi','1');
+  if(!ALERTE_VISITES||!/github\.io$/.test(location.hostname)||localStorage.getItem('so3d-moi')||sessionStorage.getItem('nd-vu'))return;
+  sessionStorage.setItem('nd-vu','1');
+  var ua=navigator.userAgent,via='';try{if(document.referrer){var h=new URL(document.referrer).hostname;if(h!==location.hostname)via=h.replace(/^www\./,'');}}catch(e){}
+  if(!via)via=/FBAN|FBAV/.test(ua)?'Facebook':/Instagram/.test(ua)?'Instagram':/WhatsApp/.test(ua)?'WhatsApp':/Messenger/.test(ua)?'Messenger':'';
+  /* « page » choisit le titre dans le Worker ; tant qu'il n'est pas mis à jour, « via » dit déjà que c'est la page promo */
+  fetch('https://so3d-livre-dor.lepoint2023.workers.dev/visite',{method:'POST',headers:{'Content-Type':'application/json'},keepalive:true,body:JSON.stringify({
+    site:'carte',page:'promo',mode:'page promo',via:'la PAGE PROMO'+(via?' ('+via+')':''),source:via,
+    appareil:/Mobi|Android|iPhone|iPad/.test(ua)?'téléphone':'ordinateur',langue:(navigator.language||'').slice(0,5)})}).catch(function(){});
+}catch(e){}})();
+</script>
 </body></html>
